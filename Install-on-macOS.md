@@ -1,4 +1,4 @@
-1. Download **[root.crt](https://github.com/ropog3ovomou/DisposableVM/releases/download/untagged-dc473dfacb2f8ff5fdf6/root.crt)** and double-click it in Finder.
+1. Download **[root.crt](https://github.com/ropog3ovomou/DisposableVM/releases/download/v1.2.1/root.crt)** and double-click it in Finder.
 
     ![Screenshot 2022-07-29 at 08 25 00](https://user-images.githubusercontent.com/107844943/181798643-2239de9a-e4c7-4ea5-9521-224c9afdbe98.png)
 
