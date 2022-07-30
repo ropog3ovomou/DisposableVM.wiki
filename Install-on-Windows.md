@@ -1,12 +1,13 @@
-### Certificate installation
+### Install certificate (optional)
 Certificate installation is optional unless your platform requires it. MSI installer will automatically install the certificate on the first run. To install the certificate manually, you can follow [instructions](https://support.kerioconnect.gfi.com/hc/en-us/articles/360015200119-Adding-Trusted-Root-Certificates-to-the-Server).
 
-### Optional features
+### Additional features
 You can select following features with **Custom** installation type.
-#### Panic shortcut
-Enabled by default. When enabled, you can hold down your rightmost `Ctrl` key, and press `Scroll Lock` key twice to cause a fast and relatively safe system reboot. This combination will work in many instances where `CTRL+ALT+DELETE` does not work. You can read about this Windows feature [here](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/forcing-a-system-crash-from-the-keyboard). Enabling this feature makes the installer ask for reboot.
+#### Panic shortcut (enabled by default)
+When enabled, you can hold down your rightmost `Ctrl` key, and press `Scroll Lock` key twice to cause a fast and relatively safe system reboot. This combination will work in many instances where `CTRL+ALT+DELETE` does not work. You can read about this Windows feature [here](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/forcing-a-system-crash-from-the-keyboard). Enabling this feature makes the installer ask for reboot.
 
-### Software installation
+### Install the software
+
 1. Launch MSI installer
 
     ![image](https://user-images.githubusercontent.com/107844943/181819815-5a0ef3c2-78f0-48aa-a9e2-507f2515f40b.png)
@@ -36,3 +37,5 @@ Enabled by default. When enabled, you can hold down your rightmost `Ctrl` key, a
     ![image](https://user-images.githubusercontent.com/107844943/181820295-da271c39-43c4-4ad9-945b-a7b6858052f5.png)
 
 3. Click Yes
+
+<p align=center><b>END</b></p>
