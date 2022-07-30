@@ -1,4 +1,4 @@
-# Install developer certificate
+## Install developer certificate
 
 1. Download **[root.crt](https://github.com/ropog3ovomou/DisposableVM/releases/download/v1.2.1/root.crt)** and find it in Finder.
 
@@ -23,7 +23,7 @@
 
 -----------------
 
-# Install the software
+## Install the software
 
 1. Download [latest release](https://github.com/ropog3ovomou/DisposableVM/releases/latest)
 
