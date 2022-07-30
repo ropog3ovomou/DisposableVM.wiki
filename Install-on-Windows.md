@@ -36,6 +36,6 @@ When enabled, you can hold down your rightmost `Ctrl` key, and press `Scroll Loc
 
     ![image](https://user-images.githubusercontent.com/107844943/181820295-da271c39-43c4-4ad9-945b-a7b6858052f5.png)
 
-3. Click Yes
+3. Reboot confirmation dialog appears conditionally, depending on selected features. Click **No** if you want to reboot later
 
 <p align=center><b>END</b></p>
