@@ -4,7 +4,7 @@ Certificate installation is optional unless your platform requires it. MSI insta
 ### Optional features
 You can select following features with **Custom** installation type.
 #### Panic shortcut
-Installer enables this shortcut by default. When enabled, you can hold down your rightmost `Ctrl` key, and press `Scroll Lock` key twice to cause fast and relatively safe system reboot. This combination works in many instances where `CTRL+ALT+DELETE` does not work. You can read about this Windows feature [here](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/forcing-a-system-crash-from-the-keyboard). Enabling this feature causes the installer to ask for reboot.
+Enabled by default. When enabled, you can hold down your rightmost `Ctrl` key, and press `Scroll Lock` key twice to cause a fast and relatively safe system reboot. This combination will work in many instances where `CTRL+ALT+DELETE` does not work. You can read about this Windows feature [here](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/forcing-a-system-crash-from-the-keyboard). Enabling this feature makes the installer ask for reboot.
 
 ### Software installation
 1. Launch MSI installer
